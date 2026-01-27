@@ -2,8 +2,6 @@
 import pandas as pd
 from typing import List, Dict
 
-
-
 #Program (CRUD)
 
 class Student_Management_System():
