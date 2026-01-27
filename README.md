@@ -3,7 +3,7 @@
 ## 📌 Overview
 
 The **Student Management System** is a Python-based application that manages student records using **Excel** as the storage backend.
-It is implemented using **Object-Oriented Programming (OOP)** principles and leverages the `openpyxl` library for handling Excel files.
+It is implemented using **Object-Oriented Programming (OOP)** principles and leverages the `pandas` library for handling Excel files.
 
 The system allows users to **add, view, search, update, and delete** student records in an easy-to-use menu-driven interface.
 
@@ -12,7 +12,7 @@ The system allows users to **add, view, search, update, and delete** student rec
 ## 🎯 Objectives
 
 * Apply **OOP concepts** (classes, encapsulation, methods).
-* Practice **file handling** using Excel with `openpyxl`.
+* Practice **file handling** using Excel with `pandas`.
 * Implement a **menu-driven program** for real-world usage.
 * Showcase a practical **portfolio project** suitable for CSE students.
 ---
@@ -62,7 +62,7 @@ StudentManagementSystem/
 ## 🚀 Technologies Used
 
 * **Python 3.x**
-* **openpyxl** (for Excel file handling)
+* **pandas** (for Excel file handling)
 
 ---
 
@@ -72,7 +72,7 @@ StudentManagementSystem/
 2. Install dependencies:
 
    ```bash
-   pip install openpyxl
+   pip install pandas
    ```
 3. Run the program:
 

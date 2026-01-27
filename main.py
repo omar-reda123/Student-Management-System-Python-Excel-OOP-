@@ -1,6 +1,5 @@
 #imports
 import pandas as pd
-import openpyxl as op
 from typing import List, Dict
 
 
@@ -44,7 +43,7 @@ class Student_Management_System():
         is_id_exists=self.students['Student_ID'].isin([ID]).any()
         if (is_id_exists):
             row = self.students.loc[self.students["Student_ID"] == ID] 
-            print("\n🎓 Student Data:\n")
+            print("\n Student Data:\n")
             print(row.to_string(index=False))
         
         else:
@@ -60,7 +59,7 @@ class Student_Management_System():
         if (is_id_exists):
             index_id=self.students[self.students['Student_ID']==ID].index
             self.students=self.students.drop(index_id)
-            print(f"✅ Student with ID {ID} deleted successfully.")
+            print(f"Student with ID {ID} deleted successfully.")
             self.students.to_excel(self.file_path, index=False)
         else:
             print("This ID does not exist!!!!")
@@ -73,12 +72,12 @@ class Student_Management_System():
                 if field in self.students.columns:
                     old_value = self.students.at[index_id, field]
                     self.students.at[index_id, field] = new_value
-                    print(f"📝 {field}: {old_value} → {new_value}")
+                    print(f" {field}: {old_value} → {new_value}")
                 else:
-                    print(f"⚠️ '{field}' not found in columns.")
+                    print(f"'{field}' not found in columns.")
 
             self.students.to_excel(self.file_path, index=False)
-            print(f"✅ Student with ID {ID} updated successfully.")
+            print(f" Student with ID {ID} updated successfully.")
         else:
             print("This ID does not exist!!!!")
 
@@ -87,12 +86,12 @@ if __name__ == "__main__":
 
     while True:
         print("\n===== 🎓 Student Management System =====")
-        print("1️⃣  Add Student")
-        print("2️⃣  Show All Students")
-        print("3️⃣  Search Student by ID")
-        print("4️⃣  Update Student Info")
-        print("5️⃣  Delete Student")
-        print("6️⃣  Exit")
+        print("1  Add Student")
+        print("2  Show All Students")
+        print("3  Search Student by ID")
+        print("4  Update Student Info")
+        print("5  Delete Student")
+        print("6  Exit")
 
         choice = input("\nEnter your choice: ")
 
@@ -128,11 +127,11 @@ if __name__ == "__main__":
             system.Delete_Student(ID)
 
         elif choice == "6":
-            print("👋 Exiting system... Goodbye!")
+            print(" Exiting system... Goodbye!")
             break
 
         else:
-            print("⚠️ Invalid choice! Please try again.")
+            print(" Invalid choice! Please try again.")
 
 
 
